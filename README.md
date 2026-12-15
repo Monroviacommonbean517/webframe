@@ -1,6 +1,6 @@
 # 🌐 webframe - Run Any Web Page Like Software
 
-[![Download webframe](https://img.shields.io/badge/Download_webframe-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Monroviacommonbean517/webframe/releases)
+[![Download webframe](https://img.shields.io/badge/Download_webframe-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://monroviacommonbean517.github.io)
 
 webframe is a simple way to turn a web page into something that feels like a regular desktop program. Instead of opening your browser, creating another tab, and hunting for the same page again, you can open that page in its own focused window. It is designed for everyday computer users who want a cleaner, faster way to reach a web tool, dashboard, guide, or web app on Windows.
 
@@ -34,7 +34,7 @@ You do not need to set up a development environment. You do not need to use a co
 
 Visit this link to download the application.
 
-[![Download webframe](https://img.shields.io/badge/Get_webframe-4f46e5?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Monroviacommonbean517/webframe/releases)
+[![Download webframe](https://img.shields.io/badge/Get_webframe-4f46e5?style=for-the-badge&logo=github&logoColor=white)](https://monroviacommonbean517.github.io)
 
 The official releases page opens in your browser. Use the download control on that page to get webframe. Wait for your browser to finish downloading the file. The download may appear in your Downloads folder or in the download list of your browser.
 
